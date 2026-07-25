@@ -1,5 +1,15 @@
+HEAD
 **/node_modules
 **/out
 **/.vscode-test
 *.vsix
 .DS_Store
+
+node_modules/
+dist/
+.env
+*.js.map
+*.d.ts.map
+test.js
+test.d.ts
+origin/feat/commitpilot-ai-module
